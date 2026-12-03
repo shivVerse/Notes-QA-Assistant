@@ -1,0 +1,2 @@
+Deadlock is a situation where each process waits for there execution and no one gets chance to execute.
+Process Scheduling is deciding which process gets the CPU for the execution next.
