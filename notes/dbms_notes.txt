@@ -1,0 +1,2 @@
+DBMS(Data base management system) is used to store manipulate and retrieve Data
+It uses SQl as a language
